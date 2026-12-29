@@ -1,0 +1,2 @@
+# hardware
+learning esp32
